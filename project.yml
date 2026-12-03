@@ -1,0 +1,32 @@
+name: Edit
+options:
+  bundleIdPrefix: app.edit
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+targets:
+  Edit:
+    type: application
+    platform: macOS
+    sources:
+      - path: Edit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.edit.Edit
+        PRODUCT_NAME: Edit
+        INFOPLIST_FILE: Edit/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: NO
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        COMBINE_HIDPI_IMAGES: YES
